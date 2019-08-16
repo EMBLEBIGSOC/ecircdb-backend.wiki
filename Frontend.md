@@ -1,0 +1,35 @@
+# Technical stack
+
+JavaScript, ReactJS, ReduxJS, PlotlyJS
+
+The various numbers and data served on APIs are utilised and visulaised using PlotlyJS and other table structures.
+
+# Setting up
+
+1. Clone the Repository
+
+```shell
+$ git clone https://github.com/EnsemblGSOC/ecircdb-frontend.git ecircdb-frontend
+$ cd ecircdb-frontend
+```
+
+2. Install dependencies
+
+```shell
+$ yarn install
+```
+
+3. Install Genoverse in the public folder
+
+```shell
+$ cd public
+$ git clone https://github.com/wtsi-web/Genoverse.git Genoverse
+```
+
+4. Start server
+
+```shell
+$ yarn start
+```
+
+5. Visit `localhost:3000`
