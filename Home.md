@@ -23,6 +23,6 @@ The project can be majorly divided in three components:
 <!-- Refrencing links -->
 
 [logo]: https://github.com/EnsemblGSOC/ecircdb-backend/blob/master/wiki-assets/ecircdb-logo.png?raw=True
-[backend]: ./Backend.md
-[database]: ./Database.md
-[frontend]: ./Frontend.md
+[backend]: https://github.com/EnsemblGSOC/ecircdb-backend/wiki/Backend
+[database]: https://github.com/EnsemblGSOC/ecircdb-backend/wiki/Database
+[frontend]: https://github.com/EnsemblGSOC/ecircdb-backend/wiki/Frontend
