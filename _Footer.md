@@ -1,0 +1,1 @@
+![logo](https://github.com/EnsemblGSOC/ecircdb-backend/raw/master/wiki-assets/ecircdb-logo.png?raw=True)
