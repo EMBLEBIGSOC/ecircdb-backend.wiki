@@ -2,7 +2,7 @@
 
 JavaScript, ReactJS, ReduxJS, PlotlyJS
 
-The various numbers and data served on APIs are utilised and visulaised using PlotlyJS and other table structures.
+The various numbers and data served on APIs are utilised and visualised using PlotlyJS and other table structures.
 
 # Setting up
 
