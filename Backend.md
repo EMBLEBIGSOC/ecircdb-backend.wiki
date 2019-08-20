@@ -59,13 +59,13 @@ The various data, numbers are computed at the backend using Python and Pandas at
    Install various pip packages required in the app from the given file. It's always important to update the file using `pip freeze > requirement.txt` with the active environment whenever there is a change in the packages or their version.
 
 6. Create a MySQL user and database normally, remember the name of the database and credentials for the user. Do not create any table structure in your newly created database, all those things should be handled via Django ORM.
-7. Configure the .env file for the project, you can clone the available `.env.stencil` file to checkout the format for .env file
+7. Configure the .env file for the project, you can clone the available `.env.stencil` file to check out the format for .env file
 
    ```shell
    $ cp .env.stencil .env
    ```
 
-   The file contains the simple configurables, which are used at various places by Django. For ex the credentials to connect with the MySQL server.
+   The file contains simply configurable, which are used at various places by Django. For example, the credentials to connect with the MySQL server.
 
 8. Fill out the database name, user, password in the .env file, you can specify the host and port for the database optionally.
 9. Migrate Files
@@ -89,8 +89,8 @@ The various data, numbers are computed at the backend using Python and Pandas at
     $ python manage.py runserver
     ```
 
-12. Visit `localhost:8000/control` and login using the account created in above step. This is the admin panel from where data can be added, deleted or modified.
-13. Check other urls from the list at `localhost:8000/api/`
+12. Visit `localhost:8000/control` and log in using the account created in the above step. This is the admin panel from where data can be added, deleted or modified.
+13. Check other URLs from the list at `localhost:8000/api/`
 
 <!-- Refrencing links -->
 
