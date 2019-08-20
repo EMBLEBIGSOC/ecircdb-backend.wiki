@@ -14,7 +14,7 @@ The purpose for this documentation is to record the various aspects of the proje
 
 # Components
 
-The project can be majorly divided into the three components:
+The project can be majorly divided into three components:
 
 1. [Backend][backend]
 2. [Database][database]
